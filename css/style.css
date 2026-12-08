@@ -34,12 +34,12 @@ body {
   line-height: 1.6;
 }
 
-
 .about {}
 .about__title {}
 .about__text {}
 .about__media {}
 .about__caption {}
+.about__quote {}
 
 .about__image {
   display: block;
@@ -74,12 +74,18 @@ body {
 .experience__title {}
 .experience__list {}
 .experience__item {}
+.experience__description {}
+
+.education {}
+.education__title {}
+.education__description {}
 
 .goals {}
 .goals__title {}
 .goals__text {}
 
 .interests {}
+.interest {}
 .interests__heading {}
 .interests__section {}
 .interests__subheading {}
@@ -99,6 +105,12 @@ body {
 .contact-form__label {}
 .contact-form__input {}
 .contact-form__action {}
+.contact-form__select {}
+.contact-form__fieldset {}
+.contact-form__legend {}
+.contact-form__radio-label {}
+.contact-form__radio {}
+.contact-form__textarea {}
 
 .projects {}
 .projects__title {}
@@ -108,6 +120,7 @@ body {
 .project-card__caption {}
 .project-card__text {}
 .projects__action {}
+.projects__result {}
 .project-card__image {
   display: block;
   width: 100%;
@@ -161,6 +174,3 @@ nav a:active {
 .profile-banner {}
 .profile-banner__name{}
 .profile-banner__profession {}
-
-
-
