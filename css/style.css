@@ -18,22 +18,10 @@ body {
 main {
   flex: 1;
 }
-.about__image {
-  display: block;
-  width: 100%;
-  max-width: 520px; /* lagom storlek på desktop, krymper på små skärmar */
-  height: auto; /* behåller proportionerna så Mac Flink inte blir utdragen */
-  border-radius: 12px;
-  margin: 16px 0;
-}
 
-.project-card__image {
-  display: block;
-  width: 100%;
-  max-width: 520px; /* lagom storlek på desktop, krymper på små skärmar */
-  height: auto; /* behåller proportionerna så Mac Flink inte blir utdragen */
-  border-radius: 12px;
-  margin: 16px 0;
+main a,
+main a:visited {
+  color: #ffffff;
 }
 
 body {
@@ -44,6 +32,22 @@ body {
     -apple-system,
     sans-serif;
   line-height: 1.6;
+}
+
+
+.about {}
+.about__title {}
+.about__text {}
+.about__media {}
+.about__caption {}
+
+.about__image {
+  display: block;
+  width: 100%;
+  max-width: 520px; /* lagom storlek på desktop, krymper på små skärmar */
+  height: auto; /* behåller proportionerna så Mac Flink inte blir utdragen */
+  border-radius: 12px;
+  margin: 16px 0;
 }
 
 .about__button {
@@ -65,6 +69,60 @@ body {
   border-color: #9ca3af;
   transform: translateY(-2px); /* lyfter knappen pytelite */
 }
+
+.experience {}
+.experience__title {}
+.experience__list {}
+.experience__item {}
+
+.goals {}
+.goals__title {}
+.goals__text {}
+
+.interests {}
+.interests__heading {}
+.interests__section {}
+.interests__subheading {}
+.interest__title {}
+.interest__description {}
+
+.contact {}
+.contact__title {}
+.contact__links {}
+.contact__section-title {}
+.contact__list {}
+.contact__item {}
+.contact__link {}
+.contact__form-section {}
+.contact-form {}
+.contact-form__group {}
+.contact-form__label {}
+.contact-form__input {}
+.contact-form__action {}
+
+.projects {}
+.projects__title {}
+.project-card {}
+.project-card__title {}
+.project-card__media {}
+.project-card__caption {}
+.project-card__text {}
+.projects__action {}
+.project-card__image {
+  display: block;
+  width: 100%;
+  max-width: 520px; /* lagom storlek på desktop, krymper på små skärmar */
+  height: auto; /* behåller proportionerna så Mac Flink inte blir utdragen */
+  border-radius: 12px;
+  margin: 16px 0;
+}
+
+.skills {}
+.skills__title {}
+.skills__description {}
+.skills__list {}
+.skills__item {}
+.skills__item--featured {}
 
 nav {
   display: flex;
@@ -100,7 +158,9 @@ nav a:active {
   transform: translateY(0); /* trycks ner när man klickar */
 }
 
-main a,
-main a:visited {
-  color: #ffffff;
-}
+.profile-banner {}
+.profile-banner__name{}
+.profile-banner__profession {}
+
+
+
