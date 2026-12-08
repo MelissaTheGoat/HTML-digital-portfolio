@@ -16,10 +16,10 @@
     <header id="site-header"></header>
 
     <main class="contact">
-      <h1 class="contact__heading">Kontakta mig</h1>
+      <h1 class="contact__title">Kontakta mig</h1>
 
       <section class="contact__links" aria-label="Kontaktvägar och profiler">
-        <h2 class="contact__subheading">Kontaktuppgifter och länkar</h2>
+        <h2 class="contact__section-title">Kontaktuppgifter och länkar</h2>
         <ul class="contact__list">
           <li class="contact__item">
             <a class="contact__link" href="mailto:mrx@hotmale.com"
@@ -48,9 +48,9 @@
       </section>
 
       <section class="contact__form-section">
-        <h2 class="contact__subheading">Skicka ett meddelande</h2>
+        <h2 class="contact__section-title">Skicka ett meddelande</h2>
 
-       
+        <form class="contact-form" action="tack.php" method="post">
           <div class="contact-form__group">
             <label class="contact-form__label" for="name">Namn:</label>
             <input
@@ -58,7 +58,7 @@
               type="text"
               id="name"
               name="name"
-              required <form class="contact-form" action="tack.php" method="post">
+              required
             />
           </div>
 
@@ -128,7 +128,7 @@
             ></textarea>
           </div>
 
-          <button class="contact-form__button" type="submit">Skicka</button>
+          <button class="contact-form__action" type="submit">Skicka</button>
         </form>
       </section>
     </main>
